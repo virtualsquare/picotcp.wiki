@@ -3,12 +3,12 @@
 ## Overview
 When using picoTCP in combination with an operating system,
 your system looks roughly like this:
-![](https://github.com/tass-belgium/picotcp/blob/master/docs/wiki_images/port_to_os.png)
+![](https://gitlab.com/picotcp/picotcp/raw/master/docs/wiki_images/port_to_os.png)
 
 The application can interface with the OS, picotcp, and picotcp-bsd through their respective APIs.
 You should already be familiar with the API of your OS of choice and the one from picoTCP.
 
-[picotcp-bsd](https://github.com/tass-belgium/picotcp-bsd) is an extra library that will provide POSIX/BSD/Berkeley style sockets, on top of the native picoTCP API, using the OS's facilities.
+[picotcp-bsd](https://gitlab.com/picotcp/picotcp-bsd) is an extra library that will provide POSIX/BSD/Berkeley style sockets, on top of the native picoTCP API, using the OS's facilities.
 
 Porting picoTCP to an operating system basically consists of a few things:
 

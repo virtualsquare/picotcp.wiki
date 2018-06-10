@@ -54,8 +54,8 @@ In order to add a new protocol to the stack, a new instance of the structure pic
 
 
 ### Protocol output: diagram
-![](https://github.com/tass-belgium/picotcp/blob/master/docs/wiki_images/Protocol_output.png)
+![](https://gitlab.com/picotcp/picotcp/raw/master/docs/wiki_images/Protocol_output.png)
 
 
 ## Protocol input: diagram
-![](https://github.com/tass-belgium/picotcp/blob/master/docs/wiki_images/Protocol_input.png)
+![](https://gitlab.com/picotcp/picotcp/raw/master/docs/wiki_images/Protocol_input.png)

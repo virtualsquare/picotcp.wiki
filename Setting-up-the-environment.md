@@ -38,16 +38,16 @@ $ sudo zypper install libpcap-devel
 
 # Get picoTCP
 
-The picoTCP source code is hosted on GitHub at https://github.com/tass-belgium/picotcp. The easiest way to get a hold of a copy is to use Git and make a clone:
+The picoTCP source code is hosted on GitHub at https://gitlab.com/picotcp/picotcp. The easiest way to get a hold of a copy is to use Git and make a clone:
 
 ```
-$ git clone https://github.com/tass-belgium/picotcp
+$ git clone https://gitlab.com/picotcp/picotcp
 ```
 
-Or if you have a github account setup with a ssh public key (recommended):
+Or if you have a gitlab account setup with a ssh public key (recommended):
 
 ``` 
-$ git clone git@github.com:tass-belgium/picotcp.git
+$ git clone git@gitlab.com:picotcp/picotcp.git
 ```
 
 # Building picoTCP

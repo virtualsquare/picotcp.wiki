@@ -7,7 +7,7 @@ In the install wizard select mingw32-base and msys-base
 1.Go into your **C:\MinGW\msys\1.0\home\<YourName>** folder, right click and select Git Bash Here
 1. Clone the repository with     
    ```
-   $git clone git@github.com:tass-belgium/picotcp.git
+   $git clone git@gitlab.com:picotcp/picotcp.git
    ```
 (Read “Prerequisites” if you haven’t used Git before or don’t have a GitHub account)     
 1. Hop over to your MinGW terminal (**C:\MinGW\msys\1.0\msys.bat**) and enter the newly created picotcp folder

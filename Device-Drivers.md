@@ -64,7 +64,7 @@ An asynchronous driver, on the other hand, might not implement the **poll** func
 Note that setting and clearing this flag may cause concurrent access issues between task context and interrupt context, so be careful to implement this properly. (Use locking, or producer/consumer)
 
 ### Note on memory allocation
-![](https://github.com/tass-belgium/picotcp/blob/master/docs/wiki_images/driver_stack_memory.png)
+![](https://gitlab.com/picotcp/picotcp/raw/master/docs/wiki_images/driver_stack_memory.png)
 
 The image above tries to illustrate how frames should be copied from and to the stack from the device drivers.
 
