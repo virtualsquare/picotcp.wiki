@@ -97,8 +97,12 @@ We can compile and link this by running
 gcc -c -o main.o -I../picotcp/build/include main.c
 gcc -o main.elf main.o ../picotcp/build/lib/libpicotcp.a
 ```
+You can create a temporary `tap0` interface with
+```bash
+ip addr add 192.168.5.5/24 dev tap0
+```
 
-Create a persistent tap device - a virtual network port. You don't need to repeat this each time, the device will exist until you reboot, or go `sudo tunctl -d tap0`
+(Old) Create a persistent tap device - a virtual network port. You don't need to repeat this each time, the device will exist until you reboot, or go `sudo tunctl -d tap0`
 ```
 sudo tunctl -u <username>
 sudo ifconfig tap0 192.168.5.5
